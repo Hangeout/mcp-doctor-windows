@@ -1,6 +1,6 @@
 # MCP Doctor for Windows
 
-A PowerShell tool by [Kaike Costa](https://github.com/Hangeout) for checking the local MCP configuration used by Claude Code and Codex.
+A PowerShell tool by [Hangeout (Kaike)](https://github.com/Hangeout) for checking the local MCP configuration used by Claude Code and Codex.
 
 The script looks for `git`, `node`, and `npx` on your terminal's PATH. It checks the basic fields of `stdio`, `http`, and `sse` entries in Claude Code's `.mcp.json`. It can also ask the installed Codex CLI to load and list the MCP configuration for the current directory. The checks do not verify whether servers respond.
 
