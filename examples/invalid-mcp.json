@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "local": {
+      "type": "stdio",
+      "args": ["server.js"]
+    },
+    "remote": {
+      "type": "http",
+      "url": "/mcp"
+    }
+  }
+}
